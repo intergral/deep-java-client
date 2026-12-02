@@ -398,6 +398,7 @@
                     <exclude>javax/**/*.*</exclude>
                     <exclude>org/codehaus/mojo/**/*.*</exclude>
                     <exclude>org/checkerframework/**/*.*</exclude>
+                    <exclude>org/jspecify/**/*.*</exclude>
                     <exclude>io/opencensus/**/*.*</exclude>
                     <exclude>com/google/gson/**/*.*</exclude>
                     <exclude>com/google/api/**/*.*</exclude>
